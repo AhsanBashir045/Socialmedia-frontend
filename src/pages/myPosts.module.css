@@ -1,0 +1,99 @@
+.mypostsContainer {
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.heading {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.postsList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.postWrapper {
+  position: relative;
+}
+
+/* Post Card Box */
+.postCard {
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  position: relative;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.postContent h3 {
+  margin: 0 0 8px 0;
+}
+
+.postContent p {
+  margin: 0;
+  color: #444;
+}
+
+.postActions {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+}
+
+.menuToggle {
+  background: none;
+  color: #444;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.menuDropdown {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #333;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.menuItem {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background-color: #444;
+}
+
+.postMedia {
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  margin-top: 12px;
+}
+
+.imageMedia,
+.videoPlayer {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
